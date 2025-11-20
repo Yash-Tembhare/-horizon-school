@@ -1,0 +1,107 @@
+Great! Now let's add your photos step by step. Here's exactly what to do:
+
+## 📁 **Step 1: Create the Images Folder**
+
+1. In VS Code, look at the left sidebar (Explorer panel)
+2. Right-click in the empty space next to your `index.html` file
+3. Click **"New Folder"**
+4. Name it: `images` (all lowercase, no spaces)
+
+Your folder structure should look like:
+```
+📁 Your Project Folder
+  ├── 📄 index.html
+  └── 📁 images (newly created)
+```
+
+## 📸 **Step 2: Add Your Photos to the Images Folder**
+
+Now add your school photos to the `images` folder. Here are the **exact file names** you should use:
+
+### **Required Photos:**
+
+**Main Photos:**
+- `hero-bg.jpg` - School building or campus (for background)
+- `about-school.jpg` - School building exterior
+- `principal.jpg` - Principal's photo
+- `director.jpg` - Director/Founder's photo
+
+**Gallery Photos (18 total):**
+- `branch1-building.jpg` - Branch 1 building
+- `branch2-building.jpg` - Branch 2 building
+- `classroom.jpg` - Classroom photo
+- `computer-lab.jpg` - Computer lab
+- `science-lab.jpg` - Science lab
+- `library.jpg` - Library
+- `playground.jpg` - Playground/sports area
+- `art-class.jpg` - Art & craft room
+- `music-room.jpg` - Music room
+- `annual-day.jpg` - Annual day celebration
+- `sports-day.jpg` - Sports day event
+- `students.jpg` - Happy students
+- `prize-ceremony.jpg` - Prize distribution
+- `classroom-activity.jpg` - Students learning
+- `campus-garden.jpg` - Green campus/garden
+- `school-bus.jpg` - School transport
+- `cafeteria.jpg` - Cafeteria
+- `independence-day.jpg` - National celebration
+
+## 🔧 **Step 3: How to Add Photos**
+
+### **Method 1: Drag & Drop**
+1. Open your computer's file explorer/finder
+2. Find your school photos
+3. **Rename them** according to the list above
+4. Drag and drop them into the `images` folder in VS Code
+
+### **Method 2: Copy-Paste**
+1. Right-click inside the `images` folder in VS Code
+2. Click "Reveal in File Explorer" (Windows) or "Reveal in Finder" (Mac)
+3. Copy your renamed photos into this folder
+
+## 📝 **Important Tips:**
+
+1. **File Names Must Match Exactly:**
+   - Use lowercase letters
+   - Use hyphens (-), not spaces
+   - Keep the `.jpg` or `.png` extension
+
+2. **Supported Formats:**
+   - JPG/JPEG (recommended)
+   - PNG
+   - WebP
+
+3. **Recommended Image Sizes:**
+   - Hero background: 1920x1080px
+   - Principal/Director photos: 800x800px
+   - Gallery images: 1200x800px
+   - Other photos: 800x600px
+
+## 🎯 **Step 4: Test Your Website**
+
+1. **Save all changes** in VS Code (Ctrl+S / Cmd+S)
+2. **Open index.html** in your browser:
+   - Right-click on `index.html` in VS Code
+   - Select "Open with Live Server" (if you have the extension)
+   - OR just double-click `index.html` in your file explorer
+
+## 🔄 **If You Don't Have All Photos Yet:**
+
+Don't worry! The placeholders will show until you add the photos. You can:
+- Add photos gradually as you take them
+- Just replace the placeholders one by one
+- The website will still work perfectly with placeholders
+
+## 🆘 **Common Issues:**
+
+**Problem:** Photos not showing?
+- ✅ Check file names match exactly (including `.jpg`)
+- ✅ Make sure photos are inside the `images` folder
+- ✅ Refresh your browser (Ctrl+F5 / Cmd+Shift+R)
+- ✅ Check the browser console (F12) for errors
+
+**Problem:** Photos are too large/slow to load?
+- ✅ Compress images using online tools like TinyPNG.com
+- ✅ Resize images to recommended dimensions
+
+Need help with anything specific? Let me know! 🚀

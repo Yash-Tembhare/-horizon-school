@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  horizon-school-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: horizon-school:latest
+    container_name: horizon-school
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+    environment:
+      - NGINX_HOST=localhost
+      - NGINX_PORT=80
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:80" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - horizon-network
+    labels:
+      - "com.horizon.description=Horizon English School Website"
+      - "com.horizon.version=1.0"
+
+networks:
+  horizon-network:
+    driver: bridge

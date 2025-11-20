@@ -1,0 +1,2609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon English School, Gondia - CBSE Primary School | "A Journey from Cradle to Career"</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ========== RESET & GLOBAL STYLES ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-yellow: #FFD700;
+            --dark-yellow: #FFA500;
+            --light-yellow: #FFF9E6;
+            --accent-yellow: #FFB800;
+            --white: #FFFFFF;
+            --dark-gray: #2C3E50;
+            --light-gray: #ECF0F1;
+            --text-dark: #34495E;
+            --text-light: #7F8C8D;
+            --shadow: rgba(0, 0, 0, 0.1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* ========== TOP INFO BAR ========== */
+        .top-bar {
+            background: var(--dark-gray);
+            color: var(--white);
+            padding: 0.8rem 2rem;
+            font-size: 0.9rem;
+        }
+
+        .top-bar-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-left {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-left span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .top-bar-right {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            color: var(--white);
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-link:hover {
+            color: var(--primary-yellow);
+        }
+
+        /* ========== NAVIGATION BAR ========== */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 0.7rem 2rem;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo-text h1 {
+            font-size: 1.6rem;
+            color: var(--white);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            font-weight: 700;
+        }
+
+        .logo-text p {
+            font-size: 0.85rem;
+            color: var(--white);
+            font-style: italic;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 0.5rem;
+        }
+
+        .nav-menu li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.7rem 1.3rem;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            display: block;
+            font-size: 1rem;
+        }
+
+        .nav-menu li a:hover,
+        .nav-menu li a.active {
+            background: var(--white);
+            color: var(--dark-yellow);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: var(--white);
+            margin: 4px 0;
+            transition: all 0.3s ease;
+            border-radius: 3px;
+        }
+
+        /* ========== HERO SECTION ========== */
+        .hero-section {
+            position: relative;
+            height: 90vh;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.9), rgba(255, 184, 0, 0.8)),
+                url('images/hero-bg.jpg') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.85), rgba(255, 184, 0, 0.75));
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 1000px;
+            padding: 2rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--white);
+            color: var(--dark-yellow);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            color: var(--white);
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+            margin-bottom: 1rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .hero-motto {
+            font-size: 2rem;
+            color: var(--white);
+            font-style: italic;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            font-weight: 600;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--white);
+            margin-bottom: 2.5rem;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--dark-yellow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            background: var(--light-yellow);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 3px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--dark-yellow);
+            transform: translateY(-5px);
+        }
+
+        .floating-shapes {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .shape {
+            position: absolute;
+            opacity: 0.1;
+            animation: float 20s infinite ease-in-out;
+        }
+
+        .shape:nth-child(1) {
+            top: 20%;
+            left: 10%;
+            font-size: 8rem;
+            animation-delay: 0s;
+        }
+
+        .shape:nth-child(2) {
+            top: 60%;
+            right: 15%;
+            font-size: 6rem;
+            animation-delay: 3s;
+        }
+
+        .shape:nth-child(3) {
+            bottom: 20%;
+            left: 20%;
+            font-size: 7rem;
+            animation-delay: 6s;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            33% {
+                transform: translateY(-30px) rotate(10deg);
+            }
+
+            66% {
+                transform: translateY(30px) rotate(-10deg);
+            }
+        }
+
+        /* ========== FEATURES SECTION ========== */
+        .features-section {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: var(--dark-yellow);
+            margin-bottom: 1rem;
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--primary-yellow);
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-top: 1.5rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 2.5rem 2rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 40px var(--shadow);
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-yellow), var(--accent-yellow));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 50px rgba(255, 215, 0, 0.3);
+            border-color: var(--primary-yellow);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--light-yellow), var(--primary-yellow));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.5rem;
+            color: var(--dark-yellow);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .feature-card h3 {
+            color: var(--dark-yellow);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* ========== ABOUT SECTION ========== */
+        .about-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--light-yellow), var(--white));
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 500px;
+            background: var(--light-gray);
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+            border: 5px solid var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 184, 0, 0.1));
+        }
+
+        .about-image i {
+            font-size: 5rem;
+            color: var(--dark-yellow);
+            z-index: 1;
+        }
+
+        .about-image span {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            font-weight: 600;
+            z-index: 1;
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        .image-note {
+            text-align: center;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: var(--dark-yellow);
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .about-text p {
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-highlights {
+            display: grid;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .highlight-item {
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .highlight-item i {
+            color: var(--dark-yellow);
+            font-size: 1.5rem;
+            margin-top: 0.2rem;
+        }
+
+        .highlight-item h4 {
+            color: var(--dark-yellow);
+            margin-bottom: 0.3rem;
+        }
+
+        /* ========== MESSAGES SECTION ========== */
+        .messages-section {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .message-card {
+            background: var(--white);
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+            overflow: hidden;
+            margin-bottom: 3rem;
+            transition: all 0.4s ease;
+        }
+
+        .message-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(255, 215, 0, 0.2);
+        }
+
+        .message-header {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .message-header h3 {
+            color: var(--white);
+            font-size: 2rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .message-content-wrapper {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 3rem;
+            padding: 3rem;
+        }
+
+        .message-image {
+            width: 100%;
+            height: 350px;
+            background: var(--light-gray);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px var(--shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+            border: 4px solid var(--primary-yellow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .message-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .message-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.05), rgba(255, 184, 0, 0.05));
+        }
+
+        .message-image i {
+            font-size: 6rem;
+            color: var(--dark-yellow);
+            z-index: 1;
+        }
+
+        .message-image span {
+            font-size: 1rem;
+            color: var(--text-dark);
+            font-weight: 600;
+            z-index: 1;
+        }
+
+        .message-text h4 {
+            color: var(--dark-yellow);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .message-text p {
+            color: var(--text-dark);
+            margin-bottom: 1.3rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .message-signature {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid var(--light-yellow);
+            font-weight: 700;
+            color: var(--dark-yellow);
+            font-size: 1.1rem;
+        }
+
+        /* ========== VISION MISSION SECTION ========== */
+        .vm-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--light-yellow), var(--white));
+        }
+
+        .vm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .vm-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+            border-left: 6px solid var(--primary-yellow);
+            transition: all 0.4s ease;
+        }
+
+        .vm-card:hover {
+            transform: translateX(15px);
+            box-shadow: 0 20px 60px rgba(255, 215, 0, 0.3);
+        }
+
+        .vm-card h3 {
+            color: var(--dark-yellow);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .vm-card h3 i {
+            font-size: 2.5rem;
+        }
+
+        .vm-card p {
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .vm-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .vm-card ul li {
+            padding: 0.8rem 0 0.8rem 2rem;
+            position: relative;
+            color: var(--text-dark);
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .vm-card ul li::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: var(--dark-yellow);
+            font-size: 1.2rem;
+            top: 0.8rem;
+        }
+
+        /* ========== GALLERY SECTION ========== */
+        .gallery-section {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .gallery-filter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.8rem 2rem;
+            background: var(--light-gray);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 280px;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 10px 40px var(--shadow);
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05) translateY(-10px);
+            box-shadow: 0 20px 60px rgba(255, 215, 0, 0.4);
+        }
+
+        .gallery-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--light-yellow), var(--primary-yellow));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+            transition: all 0.4s ease;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .gallery-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .gallery-item:hover .gallery-placeholder {
+            transform: scale(1.1);
+        }
+
+        .gallery-placeholder i {
+            font-size: 4rem;
+            color: var(--white);
+        }
+
+        .gallery-placeholder span {
+            font-size: 0.9rem;
+            color: var(--white);
+            font-weight: 600;
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+            color: var(--white);
+            padding: 2rem 1.5rem 1.5rem;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover .gallery-caption {
+            transform: translateY(0);
+        }
+
+        .gallery-caption h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ========== TESTIMONIALS SECTION ========== */
+        .testimonials-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--light-yellow), var(--white));
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px var(--shadow);
+            position: relative;
+            transition: all 0.4s ease;
+            border-left: 5px solid var(--primary-yellow);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(255, 215, 0, 0.3);
+        }
+
+        .quote-icon {
+            font-size: 3rem;
+            color: var(--primary-yellow);
+            opacity: 0.5;
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            color: var(--text-dark);
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid var(--light-yellow);
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .author-info h5 {
+            color: var(--dark-yellow);
+            font-size: 1.1rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .feedback-cta {
+            text-align: center;
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+            margin-top: 3rem;
+        }
+
+        .feedback-cta h3 {
+            color: var(--dark-yellow);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .feedback-cta p {
+            color: var(--text-dark);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== ADMISSIONS SECTION ========== */
+        .admissions-section {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .admission-banner {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: 4rem;
+            box-shadow: 0 15px 50px rgba(255, 215, 0, 0.3);
+        }
+
+        .admission-banner h2 {
+            color: var(--white);
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .admission-banner p {
+            color: var(--white);
+            font-size: 1.3rem;
+        }
+
+        .admission-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .admission-form-wrapper {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+        }
+
+        .admission-form-wrapper h3 {
+            color: var(--dark-yellow);
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 1.8rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.7rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 1rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--light-gray);
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: all 0.3s ease;
+            background: var(--white);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-yellow);
+            box-shadow: 0 0 0 4px rgba(255, 215, 0, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .btn-submit {
+            padding: 1.2rem 3rem;
+            background: linear-gradient(135deg, var(--dark-yellow), var(--accent-yellow));
+            color: var(--white);
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(255, 165, 0, 0.4);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(255, 165, 0, 0.6);
+        }
+
+        .admission-info {
+            background: linear-gradient(135deg, var(--light-yellow), var(--white));
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+        }
+
+        .admission-info h3 {
+            color: var(--dark-yellow);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .admission-steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .admission-steps li {
+            padding: 1.2rem;
+            margin-bottom: 1rem;
+            background: var(--white);
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-yellow);
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            color: var(--white);
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .contact-info-box {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-info-box h4 {
+            color: var(--dark-yellow);
+            margin-bottom: 1rem;
+        }
+
+        .contact-info-box p {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+        }
+
+        .contact-info-box i {
+            color: var(--dark-yellow);
+            font-size: 1.2rem;
+        }
+
+        /* ========== CONTACT SECTION ========== */
+        .contact-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--light-yellow), var(--white));
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .branch-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+            transition: all 0.4s ease;
+        }
+
+        .branch-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(255, 215, 0, 0.3);
+        }
+
+        .branch-header {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            color: var(--white);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .branch-header h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .branch-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--light-yellow);
+            border-radius: 10px;
+        }
+
+        .detail-item i {
+            color: var(--dark-yellow);
+            font-size: 1.5rem;
+            margin-top: 0.2rem;
+        }
+
+        .detail-item span {
+            color: var(--text-dark);
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 350px;
+            background: var(--light-gray);
+            border-radius: 15px;
+            margin-top: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .map-container i {
+            font-size: 4rem;
+            color: var(--dark-yellow);
+        }
+
+        .map-container span {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .contact-form-section {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px var(--shadow);
+            margin-top: 4rem;
+        }
+
+        .contact-form-section h3 {
+            color: var(--dark-yellow);
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .form-grid-full {
+            grid-column: 1 / -1;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: linear-gradient(135deg, var(--dark-gray), #1a252f);
+            color: var(--white);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            color: var(--primary-yellow);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .footer-section p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section ul li a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-section ul li a:hover {
+            color: var(--primary-yellow);
+            transform: translateX(5px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-link-footer {
+            width: 45px;
+            height: 45px;
+            background: var(--primary-yellow);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-link-footer:hover {
+            transform: translateY(-5px) rotate(360deg);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.5);
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .footer-bottom p {
+            margin-bottom: 0.5rem;
+        }
+
+        /* ========== SCROLL TO TOP BUTTON ========== */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            color: var(--white);
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+
+        .scroll-top.show {
+            display: flex;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.6);
+        }
+
+        /* ========== ANIMATIONS ========== */
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* ========== RESPONSIVE DESIGN ========== */
+        @media (max-width: 1024px) {
+
+            .about-content,
+            .admission-content {
+                grid-template-columns: 1fr;
+            }
+
+            .message-content-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .message-image {
+                height: 300px;
+            }
+
+            .vm-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 0;
+                flex-direction: column;
+                background: linear-gradient(135deg, var(--dark-yellow), var(--accent-yellow));
+                width: 100%;
+                height: 100vh;
+                text-align: center;
+                transition: left 0.3s ease;
+                padding: 100px 0 2rem;
+                gap: 0;
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 0.5rem 0;
+                width: 100%;
+            }
+
+            .nav-menu li a {
+                display: block;
+                padding: 1rem 2rem;
+            }
+
+            .top-bar-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .logo-text h1 {
+                font-size: 1.3rem;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-motto {
+                font-size: 1.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .features-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+        }
+
+        /* ========== UTILITY CLASSES ========== */
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-2 {
+            margin-bottom: 2rem;
+        }
+
+        .mb-3 {
+            margin-bottom: 3rem;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ========== TOP INFO BAR ========== -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="top-bar-left">
+                <span><i class="fas fa-phone"></i> +91-9765811012</span>
+                <span><i class="fas fa-envelope"></i> info@horizonschool.edu.in</span>
+                <span><i class="fas fa-clock"></i> Mon-Fri: 10:00 AM - 3:30 PM</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="https://facebook.com/your-page" class="social-link" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://instagram.com/your-page" class="social-link" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/your-channel" class="social-link" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo-section">
+                <div class="logo-img">
+                    🎓
+                </div>
+                <div class="logo-text">
+                    <h1>HORIZON ENGLISH SCHOOL</h1>
+                    <p>"A Journey from Cradle to Career"</p>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#messages" class="nav-link">Messages</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#admissions" class="nav-link">Admissions</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="floating-shapes">
+            <div class="shape">📚</div>
+            <div class="shape">✏️</div>
+            <div class="shape">🎨</div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">CBSE Affiliated Primary School</div>
+            <h1 class="hero-title">HORIZON ENGLISH SCHOOL</h1>
+            <p class="hero-motto">✨ "A Journey from Cradle to Career" ✨</p>
+            <p class="hero-subtitle">Nurturing Young Minds | Building Bright Futures | Gondia, Maharashtra</p>
+            <div class="hero-buttons">
+                <a href="#admissions" class="btn-primary">
+                    <i class="fas fa-user-plus"></i> Enroll Now
+                </a>
+                <a href="#about" class="btn-secondary">
+                    <i class="fas fa-info-circle"></i> Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Horizon?</h2>
+                <p class="section-subtitle">Empowering students with excellence in education and holistic development
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>CBSE Curriculum</h3>
+                    <p>Comprehensive CBSE-based education designed for complete development of primary students with
+                        focus on conceptual learning.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Expert Faculty</h3>
+                    <p>Highly qualified and experienced teachers dedicated to nurturing every child's unique potential
+                        with personalized attention.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Two Branches</h3>
+                    <p>Conveniently located at Mama Chowk and Cholud Road, Gondia - Making quality education accessible
+                        to all.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Holistic Development</h3>
+                    <p>Sports, arts, music, dance, and cultural activities to develop well-rounded personalities and
+                        hidden talents.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Modern Infrastructure</h3>
+                    <p>Smart classrooms, computer labs, library, science labs, and well-maintained playgrounds for
+                        comprehensive learning.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safe Environment</h3>
+                    <p>CCTV surveillance, secure campus, trained staff, and child-friendly facilities ensuring complete
+                        peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Horizon English School</h2>
+                <p class="section-subtitle">Building tomorrow's leaders through quality education and values</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <i class="fas fa-image"></i>
+                        <img src="images/about-school.jpg" alt="about-school">
+                        <!-- <span>Replace with School Building Photo<br>(images/about-school.jpg)</span> -->
+                    </div>
+                    <!-- <p class="image-note">Add your school building image in VS Code</p> -->
+                </div>
+                <div class="about-text">
+                    <h2>Welcome to Horizon English School, Gondia</h2>
+                    <p>Horizon English School is a premier CBSE-affiliated primary school located in the heart of
+                        Gondia, Maharashtra. With two conveniently located branches, we are committed to providing
+                        world-class education that nurtures young minds and prepares them for a successful future.</p>
+                    <p>Our motto <strong>"Journey from Cradle to Career"</strong> reflects our commitment to be with our
+                        students at every step of their educational journey. We combine academic excellence with
+                        character development, ensuring that every child receives personalized attention and
+                        opportunities to explore their unique talents.</p>
+                    <p>At Horizon, we don't just teach subjects; we inspire lifelong learners who are confident,
+                        creative, and compassionate individuals ready to make a positive impact on the world.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Academic Excellence</h4>
+                                <p>Strong foundation in core subjects with innovative teaching methods</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Small Class Sizes</h4>
+                                <p>Individual attention to every student ensuring personalized growth</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-trophy"></i>
+                            <div>
+                                <h4>Extracurricular Activities</h4>
+                                <p>Sports, arts, music, and cultural programs for overall development</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Values & Character</h4>
+                                <p>Building strong moral foundation and leadership qualities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MESSAGES SECTION (PRINCIPAL & DIRECTOR) ========== -->
+    <section id="messages" class="messages-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Leadership Messages</h2>
+                <p class="section-subtitle">Words of wisdom from our esteemed leaders</p>
+            </div>
+
+            <!-- Principal's Message -->
+            <div class="message-card">
+                <div class="message-header">
+                    <h3>Principal's Message</h3>
+                </div>
+                <div class="message-content-wrapper">
+                    <div class="message-image">
+                        <i class="fas fa-user-tie"></i>
+                        <div class="principal-image">
+                            <img src="images/principal.jpg" alt="School Principal">
+                        </div>
+                        <!-- <span>Principal's Photo<br>(images/principal.jpg)</span> -->
+                    </div>
+                    <div class="message-text">
+                        <h4>A Message from Our Principal</h4>
+                        <p>Dear Parents, Students, and Well-wishers,</p>
+                        <p>It is my privilege and honor to welcome you to Horizon English School, where we believe every
+                            child is unique and capable of achieving greatness. Our mission is to create an educational
+                            environment where young minds can flourish academically, socially, emotionally, and
+                            physically.</p>
+                        <p>At Horizon, we are committed to the philosophy that education extends far beyond textbooks
+                            and examinations. We strive to foster curiosity, creativity, critical thinking, and strong
+                            moral values that will serve our students throughout their lives. Our dedicated team of
+                            educators works tirelessly to ensure that each child receives the individual attention and
+                            support they deserve.</p>
+                        <p>We believe in the partnership between school, parents, and community. Together, we can build
+                            a strong foundation for our children's success. Our motto "Journey from Cradle to Career"
+                            encapsulates our commitment to being with your child at every step of their educational
+                            journey.</p>
+                        <p>I invite you to visit our campus, meet our faculty, and experience firsthand the warm,
+                            nurturing environment we have created for your children. Together, let us shape the future
+                            leaders of tomorrow.</p>
+                        <p class="message-signature">— Mrs. Gayatri Tembhare : Principal, Horizon English School, Gondia
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Director's Message -->
+            <div class="message-card">
+                <div class="message-header">
+                    <h3>Director's Message</h3>
+                </div>
+                <div class="message-content-wrapper">
+                    <div class="message-image">
+                        <img src="images/director.jpg" alt="School Director">
+                        <i class="fas fa-user-circle"></i>
+                        <!-- <span>Director's Photo<br>(images/director.jpg)</span> -->
+
+                    </div>
+                    <div class="message-text">
+                        <h4>A Message from Our Director</h4>
+                        <p>Dear Parents and Students,</p>
+                        <p>When we founded Horizon English School, our vision was clear and profound: to create an
+                            institution where children could discover their full potential and develop into confident,
+                            compassionate, and capable individuals ready to face the challenges of the 21st century.</p>
+                        <p>Education, in our view, is not merely about acquiring knowledge from textbooks or achieving
+                            high grades in examinations. It is about nurturing character, instilling values, developing
+                            critical thinking skills, and fostering a genuine love for lifelong learning. At Horizon, we
+                            have built a comprehensive ecosystem that supports every aspect of a child's development -
+                            intellectual, physical, emotional, social, and spiritual.</p>
+                        <p>Our motto "Journey from Cradle to Career" represents our unwavering commitment to providing
+                            continuous support and guidance to our students from their earliest years through their
+                            educational journey. We take pride in our modern infrastructure, experienced faculty,
+                            innovative teaching methods, and student-centered approach to education.</p>
+                        <p>We believe that every child has immense potential waiting to be unlocked. Our role is to
+                            provide the right environment, opportunities, and encouragement to help them discover and
+                            develop their unique talents and abilities.</p>
+                        <p>Thank you for trusting us with the most precious gift - your children's education and future.
+                            We promise to nurture them with care, dedication, and excellence.</p>
+                        <p class="message-signature">— Mr. Jitendra Tembhare : Director & Founder, Horizon English
+                            School,
+                            Gondia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== VISION & MISSION SECTION ========== -->
+    <section class="vm-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Vision & Mission</h2>
+                <p class="section-subtitle">Guiding principles that drive our educational philosophy</p>
+            </div>
+            <div class="vm-grid">
+                <div class="vm-card">
+                    <h3><i class="fas fa-eye"></i> Our Vision</h3>
+                    <p>To be a leading educational institution that empowers young learners to become confident,
+                        creative, and responsible global citizens equipped with knowledge, skills, values, and character
+                        for success in the 21st century and beyond.</p>
+                    <p>We envision a school where every child discovers their unique potential, develops a love for
+                        learning, and grows into an individual who contributes positively to society while maintaining
+                        strong moral and ethical values.</p>
+                </div>
+                <div class="vm-card">
+                    <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                    <p>To provide quality CBSE education in a nurturing, safe, and stimulating environment that:</p>
+                    <ul>
+                        <li>Promotes academic excellence through innovative and student-centered teaching methods</li>
+                        <li>Encourages holistic development of mind, body, and spirit</li>
+                        <li>Fosters creativity, innovation, and critical thinking skills</li>
+                        <li>Builds strong moral values, integrity, and social responsibility</li>
+                        <li>Develops effective communication and interpersonal skills</li>
+                        <li>Cultivates respect for diversity and cultural awareness</li>
+                        <li>Prepares students for future challenges and opportunities</li>
+                        <li>Partners with parents and community for student success</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="vm-card" style="margin-top: 2rem;">
+                <h3><i class="fas fa-star"></i> What Makes Horizon Special</h3>
+                <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+                    <li><strong>Academic Excellence:</strong> Comprehensive CBSE curriculum with emphasis on concept
+                        clarity and practical application</li>
+                    <li><strong>Experienced Faculty:</strong> Dedicated, qualified teachers committed to student success
+                    </li>
+                    <li><strong>Modern Infrastructure:</strong> Smart classrooms, well-equipped labs, library, and
+                        sports facilities</li>
+                    <li><strong>Extracurricular Activities:</strong> Sports, music, dance, art, drama, and various clubs
+                    </li>
+                    <li><strong>Individual Attention:</strong> Small class sizes ensuring personalized learning
+                        experience</li>
+                    <li><strong>Safe Environment:</strong> CCTV surveillance, secure campus, and trained support staff
+                    </li>
+                    <li><strong>Parent Partnership:</strong> Regular communication and involvement in child's progress
+                    </li>
+                    <li><strong>Value Education:</strong> Focus on character building and moral development</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">School Gallery</h2>
+                <p class="section-subtitle">A glimpse into life at Horizon English School - Memories in the making</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-school"></i>
+                        <img src="images/branch1-building.jpg" alt="branch1-building">
+                        <span>School Building - Branch 1<br>(images/branch1-building.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Branch 1 - Mama Chowk</h4>
+                        <p>Our beautiful campus at Mama Chowk</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-school"></i>
+                        <span>School Building - Branch 2<br>(images/branch2-building.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Branch 2 - Cholud Road</h4>
+                        <p>Modern facilities at Cholud Road campus</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-chalkboard"></i>
+                        <img src="images/classroom.jpg" alt="classroom">
+                        <span>Smart Classroom<br>(images/classroom.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Modern Classrooms</h4>
+                        <p>Interactive learning spaces</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-laptop"></i>
+                        <img src="images/computer-lab.jpg" alt="Computer lab">
+                        <span>Computer Lab<br>(images/computer-lab.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Computer Laboratory</h4>
+                        <p>Technology-enabled learning</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-flask"></i>
+                        <img src="images/science-lab.jpg" alt="science-lab">
+                        <span>Science Lab<br>(images/science-lab.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Science Laboratory</h4>
+                        <p>Hands-on experiments and discovery</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-book-open"></i>
+                        <img src="images/library.jpg" alt="library">
+                        <span>Library<br>(images/library.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>School Library</h4>
+                        <p>A world of books and knowledge</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-running"></i>
+                        <img src="images/playground.jpg" alt="playground">
+                        <span>Sports Facilities<br>(images/playground.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Playground & Sports</h4>
+                        <p>Promoting physical fitness</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-paint-brush"></i>
+                        <img src="images/art-class.jpg" alt="art-class">
+                        <span>Art Room<br>(images/art-class.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Art & Craft Studio</h4>
+                        <p>Nurturing creative expression</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-music"></i>
+                        <img src="images/music-room.jpg" alt="music-room">
+                        <span>Music Class<br>(images/music-room.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Music Room</h4>
+                        <p>Melody and rhythm classes</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-theater-masks"></i>
+                        <img src="images/annual-day.jpg" alt="annual-day">
+
+                        <span>Annual Day<br>(images/annual-day.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Annual Day Celebration</h4>
+                        <p>Showcasing student talents</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-futbol"></i>
+                        <span>Sports Day<br>(images/sports-day.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Sports Day Event</h4>
+                        <p>Celebrating sportsmanship</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-users"></i>
+                        <img src="images/students.jpg" alt="Happy-Students">
+                        <span>Students<br>(images/students.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Our Happy Students</h4>
+                        <p>Smiles that brighten our days</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-award"></i>
+                        <img src="images/prize-ceremony.jpg" alt="prize distribution">
+                        <span>Prize Distribution<br>(images/prize-ceremony.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Achievement Ceremony</h4>
+                        <p>Celebrating excellence</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-graduation-cap"></i>
+                        <img src="images/classroom-activity.jpg" alt="classroom-activity">
+                        <span>Classroom Activity<br>(images/classroom-activity.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Interactive Learning</h4>
+                        <p>Engaged and excited learners</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-tree"></i>
+                        <img src="images/campus-garden.jpg" alt="campus">
+                        <span>Green Campus<br>(images/campus-garden.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Green Campus</h4>
+                        <p>Nature-friendly environment</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-bus"></i>
+                        <img src="images/school-bus.jpg" alt="School bus">
+                        <span>School Transport<br>(images/school-bus.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>School Transport</h4>
+                        <p>Safe and comfortable travel</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-utensils"></i>
+                        <span>Cafeteria<br>(images/cafeteria.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>School Cafeteria</h4>
+                        <p>Healthy and hygienic meals</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-flag"></i>
+                        <span>Independence Day<br>(images/independence-day.jpg)</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Patriotic Celebrations</h4>
+                        <p>National festivals and events</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Parents & Students Say</h2>
+                <p class="section-subtitle">Real experiences from our Horizon family</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">Horizon English School has been an absolute blessing for our daughter.
+                        The teachers are incredibly caring and professional, and the curriculum is excellent. We've seen
+                        remarkable improvement in her confidence, academic performance, and overall personality
+                        development.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RS</div>
+                        <div class="author-info">
+                            <h5>Mrs. Radha Sharma</h5>
+                            <p>Parent - Grade 3 Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">The school's focus on both academics and extracurricular activities is
+                        truly commendable. My son loves going to school every single day, which speaks volumes about the
+                        positive and nurturing environment that Horizon has created for our children.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AP</div>
+                        <div class="author-info">
+                            <h5>Mr. Anil Patel</h5>
+                            <p>Parent - Grade 5 Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">I truly appreciate how the school maintains regular and transparent
+                        communication with parents. The teachers genuinely care about each child's progress and
+                        well-being. The infrastructure and facilities are also excellent. Highly recommended!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MD</div>
+                        <div class="author-info">
+                            <h5>Mrs. Meera Deshmukh</h5>
+                            <p>Parent - Grade 2 Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">The facilities at Horizon are excellent, and the staff is always
+                        approachable and helpful. Both my children have developed tremendously, not just academically
+                        but also in terms of social skills, confidence, and moral values. We couldn't be happier!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RT</div>
+                        <div class="author-info">
+                            <h5>Mr. Rajesh Thakur</h5>
+                            <p>Parent - Grade 1 & 4 Students</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">I absolutely love my school! My teachers are so kind and helpful, my
+                        friends are amazing, and I get to participate in so many fun activities. Every day at Horizon is
+                        exciting, and learning has become something I really enjoy!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AS</div>
+                        <div class="author-info">
+                            <h5>Ananya Sharma</h5>
+                            <p>Student - Grade 4</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">The sports and cultural activities organized by Horizon are fantastic.
+                        My daughter has discovered her passion for dance here, thanks to the constant encouragement and
+                        support from her teachers. The school truly focuses on overall development.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <h5>Mrs. Sneha Kulkarni</h5>
+                            <p>Parent - Grade 3 Student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feedback-cta">
+                <h3>Share Your Experience</h3>
+                <p>We value your feedback! Help us improve and inspire others by sharing your thoughts and experiences
+                    with Horizon English School.</p>
+                <a href="https://forms.gle/9G6Uf5aDwiFdafzR6" class="btn-primary" target="_blank">
+                    <i class="fas fa-comment-dots"></i> Submit Your Feedback
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ADMISSIONS SECTION ========== -->
+    <section id="admissions" class="admissions-section">
+        <div class="container">
+            <div class="admission-banner">
+                <h1>🎉 Admissions Open for Academic Year 2025-26 🎉</h1>
+                <p>Enroll Your Child in Horizon's Journey from Cradle to Career!</p>
+            </div>
+
+            <div class="admission-content">
+                <div class="admission-form-wrapper">
+                    <h3>📝 Admission Inquiry Form</h3>
+                    <form id="admissionForm">
+                        <div class="form-group">
+                            <label for="studentName">Student's Full Name *</label>
+                            <input type="text" id="studentName" name="studentName" required
+                                placeholder="Enter student's full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth *</label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="grade">Grade Applying For *</label>
+                            <select id="grade" name="grade" required>
+                                <option value="">Select Grade</option>
+                                <option value="Nursery">Nursery</option>
+                                <option value="LKG">LKG (Lower Kindergarten)</option>
+                                <option value="UKG">UKG (Upper Kindergarten)</option>
+                                <option value="Grade 1">Grade 1</option>
+                                <option value="Grade 2">Grade 2</option>
+                                <option value="Grade 3">Grade 3</option>
+                                <option value="Grade 4">Grade 4</option>
+                                <option value="Grade 5">Grade 5</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="parentName">Parent/Guardian Name *</label>
+                            <input type="text" id="parentName" name="parentName" required
+                                placeholder="Enter parent/guardian name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact">Contact Number *</label>
+                            <input type="tel" id="contact" name="contact" required
+                                placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com (optional)">
+                        </div>
+                        <div class="form-group">
+                            <label for="branch">Preferred Branch *</label>
+                            <select id="branch" name="branch" required>
+                                <option value="">Select Branch</option>
+                                <option value="Mama Chowk">Branch 1 - Mama Chowk (Near Sai Mangalam Lawn)</option>
+                                <option value="Cholud Road">Branch 2 - Near Cholud Road</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Information / Questions</label>
+                            <textarea id="message" name="message"
+                                placeholder="Any specific requirements or questions?"></textarea>
+                        </div>
+                        <div class="form-submit">
+                            <button type="submit" class="btn-submit">
+                                <i class="fas fa-paper-plane"></i> Submit Inquiry
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="admission-info">
+                    <h3>📋 Admission Process</h3>
+                    <ul class="admission-steps">
+                        <li>
+                            <div class="step-number">1</div>
+                            <span><strong>Fill the Inquiry Form:</strong> Submit the admission inquiry form online or
+                                visit our school office</span>
+                        </li>
+                        <li>
+                            <div class="step-number">2</div>
+                            <span><strong>School Visit:</strong> Schedule a campus tour and meet our principal and
+                                faculty</span>
+                        </li>
+                        <li>
+                            <div class="step-number">3</div>
+                            <span><strong>Interaction:</strong> Informal interaction with the child to understand their
+                                needs</span>
+                        </li>
+                        <li>
+                            <div class="step-number">4</div>
+                            <span><strong>Documentation:</strong> Submit required documents (birth certificate, address
+                                proof, previous records)</span>
+                        </li>
+                        <li>
+                            <div class="step-number">5</div>
+                            <span><strong>Fee Payment:</strong> Complete admission formalities and fee payment</span>
+                        </li>
+                        <li>
+                            <div class="step-number">6</div>
+                            <span><strong>Welcome to Horizon!</strong> Receive admission confirmation and start your
+                                journey with us</span>
+                        </li>
+                    </ul>
+
+                    <div class="contact-info-box">
+                        <h4>📞 Need Immediate Assistance?</h4>
+                        <p><i class="fas fa-phone"></i> <strong>Call:</strong> +91-9765811012</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> admissions@horizonschool.edu.in</p>
+                        <p><i class="fas fa-clock"></i> <strong>Office Hours:</strong> Mon-Sat, 9:00 AM - 4:00 PM</p>
+                    </div>
+
+                    <div class="contact-info-box"
+                        style="margin-top: 1.5rem; background: linear-gradient(135deg, var(--light-yellow), var(--white));">
+                        <h4>📄 Required Documents</h4>
+                        <ul style="list-style: disc; padding-left: 2rem; margin: 0;">
+                            <li>Birth Certificate</li>
+                            <li>Address Proof</li>
+                            <li>Previous School Records (if applicable)</li>
+                            <li>Passport Size Photos (4 copies)</li>
+                            <li>Aadhar Card (Student & Parent)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Visit us or get in touch - We're here to help!</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Branch 1 -->
+                <div class="branch-card">
+                    <div class="branch-header">
+                        <h3>🏫 Branch 1 - Mama Chowk</h3>
+                    </div>
+                    <div class="branch-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Near Sai Mangalam Lawn, Mama Chowk<br>Gondia, Maharashtra - 441601</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+91-8668216374</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>branch1@horizonschool.edu.in</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Monday - Friday: 10:00 AM - 3:30 PM<br>Saturday: 8:00 AM - 12:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3713.335305280733!2d80.20368857504391!3d21.455356280302905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2baebc1a220511%3A0xb073bd1b59c5a05b!2sSai%20Mandir%20Rd%2C%20Gondia%2C%20Maharashtra%20441601!5e0!3m2!1sen!2sin!4v1763656705278!5m2!1sen!2sin"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <!-- <span>Google Maps Embed Here<br>(Replace with iframe code)</span> -->
+                    </div>
+                </div>
+
+                <!-- Branch 2 -->
+                <div class="branch-card">
+                    <div class="branch-header">
+                        <h3>🏫 Branch 2 - Cholud Road</h3>
+                    </div>
+                    <div class="branch-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+
+                            <span>Near Cholud Road<br>Gondia, Maharashtra - 441601</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+91-8668216374</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>branch2@horizonschool.edu.in</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Monday - Friday: 10:00 AM - 3:30 PM<br>Saturday: 8:00 AM - 12:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3713.3427631389764!2d80.23028437504392!3d21.45506348030307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2baf00485956ff%3A0xfd1ee657f6b18a7d!2sHORIZON%20ENGLISH%20SCHOOL!5e0!3m2!1sen!2sin!4v1763656532146!5m2!1sen!2sin"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <!-- <span>Google Maps Embed Here<br>(Replace with iframe code)</span> -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-section">
+                <h3>📧 Send Us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" name="contactName" required
+                                placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required
+                                placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number *</label>
+                            <input type="tel" id="contactPhone" name="contactPhone" required
+                                placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What is this regarding?">
+                        </div>
+                    </div>
+                    <div class="form-group form-grid-full">
+                        <label for="contactMessage">Your Message *</label>
+                        <textarea id="contactMessage" name="contactMessage" required
+                            placeholder="How can we help you?"></textarea>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Horizon</h3>
+                <p>Horizon English School is a premier CBSE-affiliated primary school in Gondia, committed to providing
+                    quality education with a focus on holistic development.</p>
+                <p style="margin-top: 1rem; font-style: italic; color: var(--primary-yellow);">"Journey from Cradle to
+                    Career"</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/your-page" class="social-link-footer" target="_blank"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/yashtembhare258?igsh=M21jaW5xeGE0Y2Zp" class="social-link-footer"
+                        target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/your-channel" class="social-link-footer" target="_blank"><i
+                            class="fab fa-youtube"></i></a>
+                    <a href="https://twitter.com/your-page" class="social-link-footer" target="_blank"><i
+                            class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#messages"><i class="fas fa-chevron-right"></i> Leadership Messages</a></li>
+                    <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                    <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                    <li><a href="#admissions"><i class="fas fa-chevron-right"></i> Admissions</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Branch 1: Near Sai Mangalam Lawn, Mama Chowk, Gondia - 441601
+                </p>
+                <p><i class="fas fa-map-marker-alt"></i> Branch 2: Near Cholud Road, Gondia - 441601</p>
+                <p><i class="fas fa-phone"></i> +91-8668216374</p>
+                <p><i class="fas fa-envelope"></i> info@horizonschool.edu.in</p>
+            </div>
+            <div class="footer-section">
+                <h3>School Hours</h3>
+                <p><strong>Monday - Friday:</strong><br>10:00 AM - 3:30 PM</p>
+                <p><strong>Saturday:</strong><br>8:00 AM - 12:00 PM</p>
+                <p><strong>Sunday:</strong><br>Closed</p>
+                <p style="margin-top: 1rem;"><strong>Office Hours:</strong><br>Monday - Saturday<br>9:00 AM - 4:00 PM
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Horizon English School, Gondia. All Rights Reserved.</p>
+            <H2>Designed By: Yash Tembhare for Quality Education | CBSE Affiliated Primary School</H2>
+        </div>
+    </footer>
+
+    <!-- ========== SCROLL TO TOP BUTTON ========== -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // ========== NAVBAR FUNCTIONALITY ==========
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const navbar = document.getElementById('navbar');
+
+        // Toggle mobile menu
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a nav link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ========== SMOOTH SCROLLING ==========
+        navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+
+                if (targetSection) {
+                    const offset = 80;
+                    const targetPosition = targetSection.offsetTop - offset;
+
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+
+                    // Update active nav link
+                    navLinks.forEach(link => link.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+
+        // ========== SCROLL TO TOP BUTTON ==========
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // ========== FORM SUBMISSIONS ==========
+        const admissionForm = document.getElementById('admissionForm');
+        const contactForm = document.getElementById('contactForm');
+
+        admissionForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Thank you for your inquiry! Our admissions team will contact you within 24-48 hours.\n\nNote: In the actual deployment, this will be connected to your backend or email service.');
+            this.reset();
+        });
+
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Thank you for contacting us! We will respond to your message shortly.\n\nNote: In the actual deployment, this will be connected to your backend or email service.');
+            this.reset();
+        });
+
+        // ========== INTERSECTION OBSERVER FOR ANIMATIONS ==========
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all feature cards, testimonials, etc.
+        document.querySelectorAll('.feature-card, .testimonial-card, .gallery-item, .message-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        // ========== UPDATE ACTIVE NAV ON SCROLL ==========
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section[id]');
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // ========== CONSOLE MESSAGE ==========
+        console.log('%c🎓 Horizon English School - Journey from Cradle to Career', 'color: #FFD700; font-size: 20px; font-weight: bold;');
+        console.log('%cWebsite developed for Horizon English School, Gondia', 'color: #FFA500; font-size: 14px;');
+    </script>
+</body>
+
+</html>
